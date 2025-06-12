@@ -1,0 +1,25 @@
+# Ignore all .docx files anywhere in the repository
+**/*.docx
+
+# Windows thumbnail cache files
+Thumbs.db
+ehthumbs.db
+
+# Recycle Bin folder
+$RECYCLE.BIN/
+
+# Desktop.ini configuration file
+Desktop.ini
+
+# Windows shortcut files
+*.lnk
+
+# Windows Installer logs
+*.log
+
+# Windows temporary files
+~$*
+*.tmp
+
+# Crash dump files
+*.stackdump

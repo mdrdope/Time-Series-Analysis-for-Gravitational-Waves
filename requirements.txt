@@ -1,0 +1,10 @@
+# python=3.10
+
+bilby
+lalsimulation
+conda install -c conda-forge lalsuite lalsimulation
+ipywidgets
+jupyter kernel
+gwpy
+PyWavelets
+cartopy
