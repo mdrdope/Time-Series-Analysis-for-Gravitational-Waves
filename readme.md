@@ -1,11 +1,7 @@
 # Gravitational Wave Analysis and Bayesian Parameter Estimation  
 This project performs Bayesian parameter estimation for gravitational wave signals detected by LIGO-Virgo interferometers. The analysis includes likelihood computation, multiprocessing-enabled sampling, and comprehensive visualization of posterior distributions and sky localization.
 
-✅ `gw_likelihood.py`: Custom gravitational wave likelihood module for bilby framework  
-✅ Jupyter notebooks for complete analysis pipeline and data visualization  
-✅ Multi-detector analysis support (H1, L1, V1)  
-✅ Advanced sky localization and distance measurement capabilities  
-✅ Reproducible results with comprehensive output visualization  
+
 
 
 # Folder and File Structure
@@ -18,6 +14,7 @@ ym432/
 ├── GW_DistFit/
 ├── GW_DistFit_HLV/
 ├── report/
+│   └── A5_Gravitational_Wave_Coursework_ym432.pdf
 ├── .gitignore
 ├── A5_GRW_Coursework.pdf
 ├── a5_pipeline.ipynb
@@ -28,8 +25,9 @@ ym432/
 ```
 
 Description:
-- `a5_pipeline.ipynb`: Main coursework notebook containing the complete gravitational wave analysis workflow
 - `plot_raw_data.ipynb`: Data visualization notebook for strain and PSD plotting  
+- `a5_pipeline.ipynb`: Main coursework notebook containing the complete gravitational wave analysis workflow
+- `report/A5_Gravitational_Wave_Coursework_ym432.pdf`: Report of this coursework
 - `gw_likelihood.py`: Custom likelihood implementation with multiprocessing support for bilby
 - `A5_GRW_Coursework.pdf`: Course specification and assignment requirements
 - `requirements.txt`: Python package dependencies
@@ -55,14 +53,7 @@ Description:
 - `mock_galaxy_catalog.txt`: Mock galaxy catalog with positions (RA/Dec) and redshifts for host galaxy analysis
 
 
-## Report
-```plaintext
-report/
-└── A5_Gravitational_Wave_Coursework_ym432.pdf
-```
 
-Description:
-- `A5_Gravitational_Wave_Coursework_ym432.pdf`: Final coursework report
 
 
 ## Analysis Results - Two-Detector (H1L1)
@@ -121,7 +112,6 @@ Description:
 ```plaintext
 gw_likelihood.py
 ├── GWSimpleLikelihood class
-├── GWNoiseLikelihood class  
 └── compute_lnZ0 function
 ```
 
@@ -129,17 +119,6 @@ Description:
 - `GWSimpleLikelihood`: Custom bilby likelihood class supporting multi-detector gravitational wave analysis
 - `compute_lnZ0`: Utility function for computing noise evidence
 
-
-## Dependencies
-```plaintext
-requirements.txt
-├── bilby (Bayesian inference library)
-
-├── gwpy (Gravitational Wave Python)
-├── ipywidgets (Jupyter notebook widgets)
-├── cartopy (Cartographic projections)
-└── PyWavelets (Wavelet transforms)
-```
 
 
 # Environment Setup
@@ -164,7 +143,7 @@ requirements.txt
 
    - Install Python dependencies:
      ```bash
-     pip install bilby gwpy ipywidgets PyWavelets cartopy jupyter
+     pip install --no-cache-dir -r requirements.txt
      ```
 
 2. **Select the Environment in Your Notebook**:
@@ -189,9 +168,7 @@ requirements.txt
 7. **Multi-detector Comparison**: Compare H1L1 vs H1L1V1 network performance
 
 
-# Notes
-- Some analysis cells may require significant computational time (marked with warnings in notebooks)
-
-
 # License
-This project is part of academic coursework for gravitational wave data analysis. All code and analysis methods follow standard practices in the gravitational wave astronomy community.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+This project is part of academic coursework for MPhil Data Intensive Science.
