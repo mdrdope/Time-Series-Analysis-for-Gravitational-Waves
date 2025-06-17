@@ -23,3 +23,6 @@ Desktop.ini
 
 # Crash dump files
 *.stackdump
+
+# Ignore any __pycache__ directory anywhere in the repository
+**/__pycache__/
